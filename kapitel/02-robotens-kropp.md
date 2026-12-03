@@ -119,5 +119,6 @@ Kapitlet förbereder [Robot: Humanoiden](../projekt/humanoiden/README.md) och [R
 ## Läs mer
 
 - [Arduino: biblioteket Servo](https://www.arduino.cc/reference/en/libraries/servo/)
+- [BotsTest: fortsättningsövning i framåtkinematik](https://botstest.com/sv/roadmaps/learn/robot-math-control/) – se avsnittet ”Förstå ramar och rörelse” för att beräkna en robotarms verktygsposition och jämföra med en visualiserad modell.
 
 [← Föregående](01-smarta-system.md) | [Innehåll](../README.md) | [Nästa →](03-sensorer.md)
